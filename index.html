@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Calculadora de inversion</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" media="screen" href="CSS/estilo.css" />
+    <script src="validar1.js" defer></script>
+</head>
+<body>
+    <div class="header">
+        <h1>Ejercicios</h1>
+        <h2>Martinez Piña Roberto 5IV9</h2>
+    </div>
+    
+    <div class="fila-cajitas">
+        <div class="cajita">
+            <h1 class="cajitatitulo">Calculadora de inversion</h1>
+            <form id="formInversion">
+                <label>Ingrese su capital: <input type="number" id="capital"></label>
+                <button type="button" onclick="ejercicio1()">Calcular</button>
+                <p id="resultado1" class="resultados"></p>
+            </form>
+        </div>
+
+        <div class="cajita">
+            <h2 class="cajitatitulo">Calculadora de Ventas</h2>
+            <label>Ingrese su sueldo base: <input type="number" id="sueldo"></label>
+            <br>
+            <label>Venta 1: <input type="number" id="venta1"></label>
+            <br>
+            <label>Venta 2: <input type="number" id="venta2"></label>
+            <br>
+            <label>Venta 3: <input type="number" id="venta3"></label>
+            <br>
+            <button onclick="ejercicio2()">Calcular</button>
+            <p id="resultado2" class="resultados"></p>
+        </div>
+    </div>
+
+    <div class="fila-cajitas">
+        <div class="cajita">
+            <h2 class="cajitatitulo">Ejercicio 3</h2>
+            <label>Ingrese el total de la compra: <input type="number" id="compra"></label>
+            <br>
+            <button onclick="ejercicio3()">Calcular</button>
+            <p id="resultado3" class="resultados"></p>
+        </div>
+
+        <div class="cajita">
+            <h2 class="cajitatitulo">Ejercicio 4</h2>
+            <label>Ingrese calificación del parcial 1: <input type="number" id="porcentaje1"></label>
+            <br>
+            <label>Ingrese calificación del parcial 2: <input type="number" id="porcentaje2"></label>
+            <br>
+            <label>Ingrese calificación del parcial 3: <input type="number" id="porcentaje3"></label>
+            <br>
+            <label>Ingrese calificación del examen final: <input type="number" id="examen"></label>
+            <br>
+            <label>Ingrese calificación del trabajo final: <input type="number" id="trabajo"></label>
+            <br>
+            <button onclick="ejercicio4()">Calcular</button>
+            <br>
+            <p id="res4" class="resultados"></p>
+        </div>
+    </div>
+
+    <div class="fila-cajitas">
+        <div class="cajita">
+            <h2 class="cajitatitulo">Ejercicio 5</h2>
+            <label>Ingrese su año de nacimiento: <input type="number" id="nacimiento"></label>
+            <br>
+            <label>Ingrese el año actual: <input type="number" id="actual"></label>
+            <br>
+            <button onclick="ejercicio5()">Calcular</button>
+            <br>
+            <p id="res5" class="resultados"></p>
+        </div>
+
+        <div class="cajita">
+            <h2 class="cajitatitulo">Ejercicio 6</h2>
+            <label for="palabras">Escribe palabras separadas por una coma:</label>
+            <br>
+            <input type="text" id="palabras">
+            <br>
+            <button onclick="ejercicio6()">Convertir</button>
+            <p id="res6" class="resultados"></p>
+        </div>
+    </div>
+
+    <div class="fila-cajitas">
+        <div class="cajita">
+            <h2 class="cajitatitulo">Ejercicio 7</h2>
+            <label>Ingrese las horas trabajadas: <input type="number" id="horas"></label>
+            <br>
+            <label>Ingrese el pago por hora: <input type="number" id="pagoHora"></label>
+            <br>
+            <button onclick="ejercicio7()">Calcular</button>
+            <p id="res7" class="resultados"></p>
+        </div>
+
+        <div class="cajita">
+            <h2 class="cajitatitulo">Ejercicio 8</h2>
+            <label>Ingrese su salario mensual: <input type="number" id="salario"></label>
+            <br>
+            <label>Ingrese los años en la empresa: <input type="number" id="antig"></label>
+            <br>
+            <button onclick="ejercicio8()">Calcular</button>
+            <p id="res8" class="resultados"></p>
+        </div>
+    </div>
+
+    <div class="fila-cajitas">
+        <div class="cajita">
+            <h2 class="cajitatitulo">Ejercicio 9</h2>
+        <form id="registro" novalidate>
+            <label for="">Los campos con * son obligatorios</label>
+            <br>
+            <label for="nombre">Nombre *</label>
+            <br>
+            <input id="nombre" type="text" />
+            <div id="err-nombre" class="error"></div>
+
+            <label for="email">Email *</label>
+            <br>
+            <input id="email" type="email" />
+            <div id="err-email" class="error"></div>
+
+            <label for="password">Contraseña (mín. 6 caracteres, una minúscula, una mayúscula y un dígito) *</label>
+            <br>
+            <input id="password" type="password" />
+            <div id="err-password" class="error"></div>
+
+            <label for="comentarios">Comentarios ( Max 50 caracteres) *</label>
+            <br>
+            <textarea id="comentarios" rows="3"></textarea>
+            <div id="err-comentarios" class="error"></div>
+
+            <label>
+                <input id="acepto" type="checkbox" />
+                Acepto las condiciones del servicio *
+            </label>
+            <div id="err-acepto" class="error"></div>
+
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="res9" class="resultados"></p>
+    </div>
+
+    <div class="cajita">
+        <h2 class="cajitatitulo">Ejercicio 10</h2>
+        <label for="htmlInput">Pega aquí una cadena HTML (ej. con &lt;script&gt;):</label>
+        <br>
+        <textarea id="htmlInput" rows="4"></textarea>
+        <br>
+        <button id="btnSanitizar">Sanitizar</button>
+        <p>Resultado:</p>
+        <pre id="res10" class="resultados" style="background:#eef;padding:10px;border-radius:6px;"></pre>
+    </div>
+    </div>
+</body>
+</html>
